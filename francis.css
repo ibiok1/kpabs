@@ -1,0 +1,52 @@
+
+body{
+background-color: #141414; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    padding: 20px;
+
+
+
+
+}
+
+
+
+
+.socialink{
+background-color: #1f1f1f;
+    width: 100%;
+    max-width: 380px;
+    padding: 70px;
+    border-radius: 12px;
+    text-align: center;
+   align-items: center;
+   min-height: 80vh;
+}
+ .img{
+
+ width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover
+
+ }
+.button{
+
+    display: flex;
+    flex-direction: column; 
+    gap: 16px;
+  
+}
+.button button {
+    background-color: #333333; 
+    color: #ffffff;            
+    border: none;              
+    padding: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px; 
+    width: 260px;
+}
